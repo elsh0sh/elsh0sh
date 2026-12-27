@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270">
+<title>Ashraf Shaheen</title>
+<rect width="1200" height="270" rx="14" fill="#141b23"/>
+<g fill="none" stroke-width="1.6">
+<ellipse cx="955" cy="133" rx="133" ry="52" transform="rotate(-56 955 133)" stroke="#a3bdcb" opacity="1.00"/>
+<ellipse cx="958" cy="132" rx="139" ry="55" transform="rotate(-54 958 132)" stroke="#a3bdcb" opacity="0.98"/>
+<ellipse cx="961" cy="131" rx="145" ry="58" transform="rotate(-52 961 131)" stroke="#a3bdcb" opacity="0.95"/>
+<ellipse cx="964" cy="130" rx="151" ry="61" transform="rotate(-50 964 130)" stroke="#a3bdcb" opacity="0.93"/>
+<ellipse cx="967" cy="129" rx="157" ry="64" transform="rotate(-48 967 129)" stroke="#a3bdcb" opacity="0.90"/>
+<ellipse cx="970" cy="128" rx="163" ry="67" transform="rotate(-46 970 128)" stroke="#a3bdcb" opacity="0.88"/>
+<ellipse cx="973" cy="127" rx="169" ry="70" transform="rotate(-44 973 127)" stroke="#a3bdcb" opacity="0.86"/>
+<ellipse cx="976" cy="126" rx="175" ry="73" transform="rotate(-42 976 126)" stroke="#a3bdcb" opacity="0.83"/>
+<ellipse cx="979" cy="125" rx="181" ry="76" transform="rotate(-40 979 125)" stroke="#a3bdcb" opacity="0.81"/>
+<ellipse cx="982" cy="124" rx="187" ry="79" transform="rotate(-38 982 124)" stroke="#a3bdcb" opacity="0.78"/>
+<ellipse cx="985" cy="123" rx="193" ry="82" transform="rotate(-36 985 123)" stroke="#ffb17e" opacity="0.76"/>
+<ellipse cx="988" cy="122" rx="199" ry="85" transform="rotate(-34 988 122)" stroke="#a3bdcb" opacity="0.74"/>
+<ellipse cx="991" cy="121" rx="205" ry="88" transform="rotate(-32 991 121)" stroke="#a3bdcb" opacity="0.71"/>
+<ellipse cx="994" cy="120" rx="211" ry="91" transform="rotate(-30 994 120)" stroke="#a3bdcb" opacity="0.69"/>
+<ellipse cx="997" cy="119" rx="217" ry="94" transform="rotate(-28 997 119)" stroke="#a3bdcb" opacity="0.66"/>
+<ellipse cx="1000" cy="118" rx="223" ry="97" transform="rotate(-26 1000 118)" stroke="#a3bdcb" opacity="0.64"/>
+<ellipse cx="1003" cy="117" rx="229" ry="100" transform="rotate(-24 1003 117)" stroke="#a3bdcb" opacity="0.62"/>
+<ellipse cx="1006" cy="116" rx="235" ry="103" transform="rotate(-22 1006 116)" stroke="#a3bdcb" opacity="0.59"/>
+<ellipse cx="1009" cy="115" rx="241" ry="106" transform="rotate(-20 1009 115)" stroke="#a3bdcb" opacity="0.57"/>
+<ellipse cx="1012" cy="114" rx="247" ry="109" transform="rotate(-18 1012 114)" stroke="#a3bdcb" opacity="0.54"/>
+<ellipse cx="1015" cy="113" rx="253" ry="112" transform="rotate(-16 1015 113)" stroke="#a3bdcb" opacity="0.52"/>
+<ellipse cx="1018" cy="112" rx="259" ry="115" transform="rotate(-14 1018 112)" stroke="#a3bdcb" opacity="0.50"/>
+<ellipse cx="1021" cy="111" rx="265" ry="118" transform="rotate(-12 1021 111)" stroke="#a3bdcb" opacity="0.47"/>
+<ellipse cx="1024" cy="110" rx="271" ry="121" transform="rotate(-10 1024 110)" stroke="#a3bdcb" opacity="0.45"/>
+<ellipse cx="1027" cy="109" rx="277" ry="124" transform="rotate(-8 1027 109)" stroke="#a3bdcb" opacity="0.42"/>
+<ellipse cx="1030" cy="108" rx="283" ry="127" transform="rotate(-6 1030 108)" stroke="#a3bdcb" opacity="0.40"/>
+<ellipse cx="1033" cy="107" rx="289" ry="130" transform="rotate(-4 1033 107)" stroke="#a3bdcb" opacity="0.38"/>
+<ellipse cx="1036" cy="106" rx="295" ry="133" transform="rotate(-2 1036 106)" stroke="#a3bdcb" opacity="0.35"/>
+<ellipse cx="1039" cy="105" rx="301" ry="136" transform="rotate(0 1039 105)" stroke="#a3bdcb" opacity="0.33"/>
+<ellipse cx="1042" cy="104" rx="307" ry="139" transform="rotate(2 1042 104)" stroke="#a3bdcb" opacity="0.30"/>
+<ellipse cx="1045" cy="103" rx="313" ry="142" transform="rotate(4 1045 103)" stroke="#a3bdcb" opacity="0.28"/>
+<ellipse cx="1048" cy="102" rx="319" ry="145" transform="rotate(6 1048 102)" stroke="#a3bdcb" opacity="0.26"/>
+<ellipse cx="1051" cy="101" rx="325" ry="148" transform="rotate(8 1051 101)" stroke="#a3bdcb" opacity="0.23"/>
+<ellipse cx="1054" cy="100" rx="331" ry="151" transform="rotate(10 1054 100)" stroke="#a3bdcb" opacity="0.21"/>
+<ellipse cx="1057" cy="99" rx="337" ry="154" transform="rotate(12 1057 99)" stroke="#a3bdcb" opacity="0.18"/>
+</g>
+<text x="64" y="145" font-family="Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-3" fill="#f6f5f1">Ashraf Shaheen</text>
+<path d="M69 195h42" stroke="#ffb17e" stroke-width="4"/>
+<text x="131" y="203" font-family="monospace" font-size="27" fill="#bfd0dc">@elsh0sh</text>
+</svg>
